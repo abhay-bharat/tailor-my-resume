@@ -1,0 +1,116 @@
+.job-input-container {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 2rem;
+  animation: slideIn 0.3s ease-out;
+}
+
+.job-input-form {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.job-input-label-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.job-input-label {
+  color: #333;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.character-count {
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.job-input-textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1rem;
+  resize: vertical;
+  transition: border-color 0.3s ease;
+}
+
+.job-input-textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.job-input-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.btn-analyze {
+  flex: 1;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+}
+
+.job-input-tips {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+}
+
+.job-input-tips h4 {
+  color: #667eea;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.job-input-tips ul {
+  list-style: none;
+}
+
+.job-input-tips li {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1024px) {
+  .job-input-container {
+    grid-template-columns: 1fr;
+  }
+
+  .job-input-tips {
+    height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .job-input-form {
+    padding: 1.5rem;
+  }
+
+  .job-input-textarea {
+    font-size: 16px;
+  }
+}

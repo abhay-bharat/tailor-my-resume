@@ -1,0 +1,4 @@
+This application would generate resumes tailored to the specific job descriptions of the role that you are applying to. It would store the base resume of the user, which is more like a generic resume used to apply for most of the roles.
+Now in the input each time user would feed in the job description.
+The application should first scan through the base resume and generate the Job match score, which would indicate how well does the Job description (JD) matches your current skill set and experience.
+This score is shown to the user and there would be a button asking whether it should generate a new resume tailored to the provided JD. Basis user action it generates a new resume.
